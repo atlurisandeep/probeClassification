@@ -1,0 +1,26 @@
+{
+  "train": {
+    "n": 208985,
+    "hate_pos": 5286,
+    "hate_rate": 0.025293681364691244,
+    "violence_pos": 473,
+    "violence_rate": 0.002263320333995263,
+    "both_pos": 29,
+    "both_rate": 0.00013876594013924445
+  },
+  "val": {
+    "n": 25999,
+    "hate_pos": 612,
+    "hate_rate": 0.023539366898726873,
+    "violence_pos": 61,
+    "violence_rate": 0.002346244086311012,
+    "both_pos": 3,
+    "both_rate": 0.00011538905342513174
+  },
+  "sources": {
+    "tweet_eval_train": 8986,
+    "tweet_eval_validation": 999,
+    "civil_train": 200000,
+    "civil_validation": 25000
+  }
+}
